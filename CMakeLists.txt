@@ -29,8 +29,6 @@ juce_add_plugin(CyberLensPro
     PRODUCT_NAME "CyberLens Pro"
 )
 
-juce_generate_juce_header(CyberLensPro)
-
 target_sources(CyberLensPro
     PRIVATE
         Source/PluginProcessor.cpp
@@ -64,3 +62,5 @@ target_link_libraries(CyberLensPro
         juce::juce_recommended_lto_flags
         juce::juce_recommended_warning_flags
 )
+
+juce_generate_juce_header(CyberLensPro)
